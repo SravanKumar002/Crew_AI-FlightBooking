@@ -1,0 +1,1 @@
+Rove Hotels, Premier Inn Dubai Al Jaddaf, Ibis Styles, Mercure Hotel Suites/Apartments in Barsha Heights, City Seasons Towers Hotel
